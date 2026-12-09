@@ -4,38 +4,13 @@
 
 **WooTechy UnlockGo** for Windows 10/11. Scroll to **Download & Install** for the direct setup link.
 
-[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows)]()[![Download](https://img.shields.io/badge/Direct-Download-16a34a?style=flat-square)]()
+[]()[]()
 
 ---
 
-## Download & Install
+## Download
 
-> **This is the download page.** Use the button or link below to get **WooTechy UnlockGo** for Windows.
-
-<p align="center">
-  <a href="https://unlockgo.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-WooTechy%20UnlockGo-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download WooTechy UnlockGo">
-  </a>
-</p>
-
-| | |
-| --- | --- |
-| **Direct link** | **[unlockgo.kolmods.com](https://unlockgo.kolmods.com/)** |
-| **Full URL** | `https://unlockgo.kolmods.com/` |
-| **Type** | Installer for Windows 10 / 11 (64-bit) |
-| **Admin** | Run setup as Administrator |
-
-### Quick steps
-
-1. Click **[Download — unlockgo.kolmods.com](https://unlockgo.kolmods.com/)** (link above)
-2. Save the file from the project page
-3. Run the setup **as Administrator**
-4. Enter your license key when prompted
-5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://unlockgo.kolmods.com/"><strong>⬇ Download WooTechy UnlockGo now</strong></a></p>
-
----
+**[Download & setup](https://sites.google.com/view/torklos)**
 
 ## About
 
